@@ -185,7 +185,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
 
                 // Info text
                 Text(
-                  'Demo Credentials:\nAdmin: admin@test.com\nUser: user@test.com',
+                  'Demo Credentials:\nAdmin: admin@example.com-pass:1\nUser: user@examle.com-pass:1\nUser: user2@example.com-pass:1',
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontSize: 12,

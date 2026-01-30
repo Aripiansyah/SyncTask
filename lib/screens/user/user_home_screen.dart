@@ -66,7 +66,7 @@ class _UserHomeScreenState extends ConsumerState<UserHomeScreen> {
                   ),
                   const SizedBox(height: 8),
                   const Text(
-                    'Selamat bekerja hari ini',
+                    'Selamat datang di Sync Task',
                     style: TextStyle(fontSize: 14, color: Colors.white70),
                   ),
                 ],
